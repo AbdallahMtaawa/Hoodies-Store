@@ -1,0 +1,243 @@
+:root {
+    --main-color: #239b7e;
+    --main-font: "Playfair Display SC", serif;
+    --primary-font: "Roboto", sans-serif;
+    --card-background: #ebf1f0;
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+.container {
+    margin: 8% 8% 15%;
+
+}
+header {
+    margin: 2% 5%;
+    display: flex;
+    justify-content: space-between;
+}
+header .logo {
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+header .menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    margin-right: 4rem;
+}
+header .menu span {
+    background-color: var(--main-color);
+    border: 1px solid #239b7e;
+    width: 40px;
+    height: 1px;
+    margin: 2px;
+}
+section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+section .first-section-content {
+    padding: 100px 30px;
+    width: 50%;
+}
+section .first-section-content h1 {
+    font-weight: bold;
+    font-size: 5rem;
+    font-family: var(--main-font);
+    color: darkgray;
+}
+section .first-section-content span {
+    font-size: 5rem;
+    font-weight: bolder;
+    font-family: var(--main-font);
+    color: black;
+}
+section .first-section-content p {
+    margin: 25px 0;
+    left: auto;
+    width: 50%;
+    font-size: 1rem;
+}
+
+section .first-section-content button {
+    padding: 10px 20px;
+    width: fit-content;
+    background-color: var(--main-color);
+    color: white;
+    border: 0;
+    border-radius: 7px;
+    margin-right: 5px;
+    transition: all 0.5s ease-out;
+}
+section .first-section-content #two {
+    background-color: white;
+    color: var(--main-color);
+    border: 2px solid var(--main-color);
+    transition: all 0.5s ease-out;
+}
+section .first-section-content #two:hover {
+    transition: all 0.5s ease-out;
+    padding: 10px 20px;
+    width: fit-content;
+    background-color: var(--main-color);
+    color: white;
+    border-radius: 7px;
+    margin-right: 5px;
+}
+section .first-img {
+    background: url(images/first-img.jpg);
+    width: 400px;
+    height: 400px;
+    background-size: cover;
+    background-position: top;
+    border-radius: 100%;
+    box-shadow: 4px 7px 5px 2px #bcbaba;
+
+}
+section .second-image {
+    background: url(images/sec-img.jpg);
+    width: 400px;
+    height: 400px;
+    background-size: cover;
+    background-position: top;
+    border-radius: 100%;
+    box-shadow: 4px 7px 5px 2px #bcbaba;
+
+}
+section .second-section-content {
+    width: 50%;
+    align-items: flex-end;
+
+
+}
+
+section .second-section-content h1 {
+    font-weight: bold;
+    font-size: 5rem;
+    font-family: var(--main-font);
+    color: darkgray;
+    right: 0;
+}
+section .second-section-content span {
+    font-size: 5rem;
+    font-weight: bolder;
+    font-family: var(--main-font);
+    color: black;
+}
+section .second-section-content p {
+    margin: 25px 0;
+    font-size: 1rem;
+} 
+section .second-section-content button {
+    padding: 10px 20px;
+    width: fit-content;
+    background-color: var(--main-color);
+    color: white;
+    border: 0;
+    border-radius: 7px;
+    margin-right: 5px;
+}
+.products {
+    margin: 10rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.products h1 {
+    font-size: 2rem;
+}
+.products .button-container {
+    width: fit-content;
+    flex-direction: row;
+    padding: 10px;
+}
+.products .button-container button {
+    padding: 10px ;
+    margin: 30px 10px;
+    border-radius: 5px;
+    border: 2px solid #239b7e;
+    color: #239b7e;
+    background: transparent;
+    transition: all 0.5s ease-out;
+}
+.products .button-container button:hover {
+    color: white;
+    background-color: var(--main-color);
+    border: 2px solid #239b7e;
+    transition: all 0.5s ease;
+}
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 60%;
+    margin: auto;
+}
+.cards-container .card {
+    margin: 20px auto;
+    width: 30%;
+}
+.cards-container .card .first-card,
+.cards-container .card .second-card,
+.cards-container .card .third-card {
+    background-color: var(--card-background);
+    height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+
+}
+.cards-container .card .first-card img,
+.cards-container .card .second-card img,
+.cards-container .card .third-card img {
+    width: 200px;
+    justify-content: center;
+    text-align: center;
+    align-content: center;
+    align-items: center;
+}
+.cards-container .card h2 {
+    font-family: var(--primary-font);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.cards-container .card p {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.cards-container .card a {
+    font-family: var(--primary-font);
+    margin-bottom: 10px;
+    text-decoration: none;
+    color: var(--main-color);
+    border-bottom: 1px solid var(--main-color);
+}
+.OUR-CLIENT {
+    /* display: flex; */
+    justify-content: center;
+}
+.OUR-CLIENT h1 {
+    font-family: var(--primary-font);
+    font-size: 2rem;
+    margin-bottom: 10rem;
+    text-align: center;
+    margin-top: 10rem;
+}
+.customer-ali .customer-img {
+    background-image: url(images/ali.jpg);
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    background-size: cover;
+    background-position: center;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
